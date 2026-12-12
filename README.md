@@ -1,7 +1,7 @@
 
 # ThinkPad T440 – Ubuntu Linux & Hardware Refresh
 
-📅 **March 2025**
+**March 2025**
 
 I came across my old Lenovo ThinkPad T440 and thought it would be a fun little project to bring it back to life.
 
@@ -9,7 +9,7 @@ The idea was to turn it into a small cybersecurity homelab, experiment with Linu
 
 Before getting started, I decided to give the laptop a hardware refresh, replace Windows with Ubuntu, and clean it up after years of use.
 
-## 🔧 What I Upgraded
+## What I Upgraded
 
 | Component | Original | Upgraded |
 |---|---|---|
@@ -18,7 +18,7 @@ Before getting started, I decided to give the laptop a hardware refresh, replace
 | Storage | HDD | Samsung 870 EVO 1TB SSD |
 | Internal condition | Dusty | Cleaned |
 
-## 🛠️ The Process
+## The Process
 
 A bit of hands-on work went into bringing the laptop back to life:
 
@@ -28,7 +28,7 @@ A bit of hands-on work went into bringing the laptop back to life:
 - Replaced Windows with Ubuntu Linux using a bootable USB drive.
 - Set everything up and checked that the system was running properly.
 
-## 📸 Hardware Upgrade & Cleaning
+## Hardware Upgrade & Cleaning
 
 A couple of pictures from the teardown and cleaning process.
 
@@ -36,7 +36,7 @@ A couple of pictures from the teardown and cleaning process.
 
 ![ThinkPad T440 internal hardware](img/thinkpad-t440-disassembled-2.jpg)
 
-## 🚀 The Result & Limitations
+## The Result & Limitations
 
 The upgrades gave the ThinkPad a new lease on life. Ubuntu ran nicely, the SSD made the system more responsive, and the additional RAM helped with everyday multitasking.
 
