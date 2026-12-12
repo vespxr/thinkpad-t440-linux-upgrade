@@ -5,7 +5,7 @@
 
 I came across my old Lenovo ThinkPad T440 and thought it would be a fun little project to bring it back to life.
 
-The idea was to turn it into a small cybersecurity homelab, experiment with Linux, and have a machine to practise different security-related tools and technologies.
+The idea was to turn it into a small cybersecurity home-lab, experiment with Linux, and have a machine to practise different security related tools and technologies.
 
 Before getting started, I decided to give the laptop a hardware refresh, replace Windows with Ubuntu, and clean it up after years of use.
 
