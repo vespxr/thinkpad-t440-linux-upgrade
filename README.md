@@ -34,7 +34,7 @@ A couple of pictures from the teardown and cleaning process.
 
 ![ThinkPad T440 disassembled](img/thinkpad-t440-disassembled-1.jpg)
 
-![ThinkPad T440 internal hardware](img/thinkpad-t440-disassembled-2.jpg)
+![ThinkPad T440 internal hardware](img/thinkpad-t440-disassembled-2.jpeg)
 
 ## The Result & Limitations
 
