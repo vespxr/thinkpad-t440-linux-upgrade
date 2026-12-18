@@ -1,9 +1,9 @@
 
-# ThinkPad T440 – Ubuntu Linux & Hardware Refresh
+# ThinkPad T480 – Ubuntu Linux & Hardware Refresh
 
 **March 2025**
 
-I came across my old Lenovo ThinkPad T440 and thought it would be a fun little project to bring it back to life.
+I came across my old Lenovo ThinkPad T480 and thought it would be a fun little project to bring it back to life.
 
 The idea was to turn it into a small cybersecurity home-lab, experiment with Linux, and have a machine to practise different security related tools and technologies.
 
@@ -32,15 +32,15 @@ A bit of hands-on work went into bringing the laptop back to life:
 
 A couple of pictures from the teardown and cleaning process.
 
-![ThinkPad T440 disassembled](img/thinkpad-t440-disassembled-1.jpg)
+![ThinkPad T480 disassembled](img/thinkpad-t440-disassembled-1.jpg)
 
-![ThinkPad T440 internal hardware](img/thinkpad-t440-disassembled-2.jpeg)
+![ThinkPad T480 internal hardware](img/thinkpad-t440-disassembled-2.jpeg)
 
 ## The Result & Limitations
 
 The upgrades gave the ThinkPad a new lease on life. Ubuntu ran nicely, the SSD made the system more responsive, and the additional RAM helped with everyday multitasking.
 
-However, when I started experimenting with cybersecurity tools and homelab setups, I quickly realised that the T440's older processor was a limiting factor.
+However, when I started experimenting with cybersecurity tools and homelab setups, I quickly realised that the T480's older processor was a limiting factor.
 
 Despite the RAM and storage upgrades, the processing power wasn't quite enough for some of the workloads I wanted to experiment with.
 
